@@ -1,0 +1,6 @@
+Qué hace esta ruta.
+Recibir una petición, procesarla y luego dar una respuesta. 
+Para qué podría servir en una aplicación comunitaria.
+Para mantener a las personas comunicadas, guardar información 
+relevante, informar y organizar los datos de la comunidad e identificar 
+las necesidades de cada habitante. 

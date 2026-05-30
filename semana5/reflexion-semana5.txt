@@ -1,0 +1,10 @@
+¿Cómo podrían las APIs ayudar a que las comunidades compartan información,
+ reportes o alertas de manera organizada?
+
+La APIs nos ayudan a crear aplicaciones que integran y organizan información
+de diferentes fuentes para generar alertas y reportes oportunos. 
+Esto permite mantener a la comunidad mejor informada, facilitar el
+acceso a datos relevantes y promover una respuesta más rápida ante
+situaciones que requieren atención. Además, contribuyen a la transparencia, 
+la participación ciudadana y la toma de decisiones basada en información 
+actualizada y confiable.
